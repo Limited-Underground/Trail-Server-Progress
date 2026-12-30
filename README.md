@@ -1,34 +1,10 @@
-# MeshTrail Server
+# MeshTrail Server has moved
 
-MeshTrail Server is an optional companion project for the MeshTrail ecosystem. It
-is being developed privately. This public record reports milestones without
-publishing source code, firmware, private infrastructure, device identifiers,
-credentials, or operational evidence.
+MeshTrail Server is now open source, under the Apache License 2.0:
 
-The base MeshTrail field path remains offline-first. MeshTrail Server and its
-gateway are optional and their absence or failure must not prevent supported
-local field operation.
+**<https://github.com/Limited-Underground/MeshTrail-Server>**
 
-## Current progress
+The code, what works, what has not been tried yet, and how to install it are all there. Please open issues there too.
 
-- Named administration, managed group/device records and bounded retention,
-  export and deletion have passed isolated database and interface checks.
-- Offline map-package delivery and a local browser viewer have passed host
-  checks. Deployment, trusted client access and operational recovery remain open.
-- Authenticated gateway sessions, bounded queues and interruption recovery have
-  passed production-code host tests. The gateway network composition also builds
-  for its development target; this is not physical network or radio acceptance.
-- Disposable database backup/restore checks preserve records, schema and
-  permissions, and a backup cleanup failure path has been corrected and tested.
-  Backup policy and operational recovery acceptance are still pending.
-
-The gateway features remain disabled until approved protected storage and
-configuration are available. Target network behavior, radio interoperability,
-endurance and deployment require separate validation. No supported production
-release, guaranteed delivery, safety or field-readiness claim is made.
-
-## Source availability
-
-MeshTrail Server source code is private and is not distributed through this public
-progress repository. Historical source versions that were previously published
-retain the licenses attached to those versions.
+This page held progress notes while the source was private. I no longer update it. The other files here are old notes and
+are out of date in places.
